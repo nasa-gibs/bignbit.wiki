@@ -57,3 +57,4 @@ The basic structure of a CMA is as follows:
 * Do we need to automate the creation of CMR metadata for testing as well?
 * Is uploading a granule to the podaac-*-svc-protected bucket the only requirement for processing through bignbit? Or do we need to mock cumulus ingestion?
 * What is the naming convention for the "alt dataset name" used in the bucket key?
+* Will the `cmr` block from above be able to access metadata for products from other DAACs on our SIT/UAT venues?
