@@ -1,3 +1,5 @@
+Skip to procedure: [https://github.com/podaac/bignbit/wiki/How-to-Test-Data-in-Bignbit#procedure](https://github.com/podaac/bignbit/wiki/How-to-Test-Data-in-Bignbit#procedure)
+
 ## The Bignbit Step Function
 
 ![step_function](https://github.com/user-attachments/assets/783e0cd7-1945-4ad9-aa8f-5c3e2e2a5f67)
